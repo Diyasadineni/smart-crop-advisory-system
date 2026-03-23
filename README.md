@@ -1,10 +1,6 @@
 # smart-crop-advisory-system
 Agricultural Crop Profit Prediction and Advisory System using Machine Learning, Deep Learning, and Explainable AI
 
-# Smart Crop Advisory System
-
-Agricultural Crop Profit Prediction and Advisory System using Machine Learning, Deep Learning, and Explainable AI.
-
 ## Overview
 An end-to-end intelligent system that predicts crop profitability and generates 
 state-wise crop advisories by fusing Indian crop yield data with mandi market 
